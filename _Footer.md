@@ -1,1 +1,1 @@
-<p class="center">TimeshEAT</p>
+<p align="center">TimeshEAT</p>
